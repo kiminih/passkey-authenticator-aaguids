@@ -1236,7 +1236,7 @@
     "aaguid": "0076631b-d4a0-427f-5773-0ec71c9e0279"
   },
   {
-    "name": "Passkey provider for Windows that stores passkeys in KeePass databases",
+    "name": "KeePassPasskey: Passkey provider for Windows that stores passkeys in KeePass databases",
     "aaguid": "9addb28c-b46f-4402-808f-019651441ff3"
   },
   {
