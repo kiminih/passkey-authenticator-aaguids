@@ -96,7 +96,7 @@
     "aaguid": "341e4da9-3c2e-8103-5a9f-aad887135200"
   },
   {
-    "name": "Pone Biometrics OFFPAD Authenticator",
+    "name": "OFFPAD+",
     "aaguid": "69700f79-d1fb-472e-bd9b-a3a3b9a9eda0"
   },
   {
@@ -568,6 +568,10 @@
     "aaguid": "85203421-48f9-4355-9bc8-8a53846e5083"
   },
   {
+    "name": "IDEX CTAP2.1 Biometric PD71",
+    "aaguid": "f292cc91-22a8-a7fc-a224-fbf6db11c7c4"
+  },
+  {
     "name": "YubiKey 5 FIPS Series with NFC",
     "aaguid": "fcc0118f-cd45-435b-8da1-9782b2da0715"
   },
@@ -836,6 +840,10 @@
     "aaguid": "773c30d9-5919-4e96-a4f5-db65e95cf890"
   },
   {
+    "name": "Taglio CTAP2.1 Enterprise Smartcard Bio PD71",
+    "aaguid": "7a6110ff-b100-9d71-b547-3d2ff1b0ae73"
+  },
+  {
     "name": "IDEMIA Cosmo FIDO R2 USB-C FIPS E",
     "aaguid": "23485084-2d0d-49e1-9b7d-b1a63cd8c891"
   },
@@ -1058,6 +1066,10 @@
   {
     "name": "Precision InnaIT Key FIDO 2 Level 2 certified",
     "aaguid": "6832d205-75f2-44c7-a864-e868c796d06e"
+  },
+  {
+    "name": "Password Bunny password manager with synced passkeys, passwords, and authenticator codes on iOS, macOS, Android, and a Chromium browser extension",
+    "aaguid": "5a76e4b2-7c1f-4d3e-9b9a-8e2f5c1d6a30"
   },
   {
     "name": "Ensurity AUTH BioPro Desktop",
@@ -1418,6 +1430,10 @@
   {
     "name": "IDEMIA SOLVO Fly 80 R3 FIDO Card c",
     "aaguid": "dda9aa35-aaf1-4d3c-b6db-7902fd7dbbbf"
+  },
+  {
+    "name": "EasyFire Vault",
+    "aaguid": "92d6c4cf-32de-4a16-840d-32b6d151140e"
   },
   {
     "name": "Excelsecu eSecu FIDO2 Security Key",
