@@ -884,6 +884,10 @@
     "aaguid": "ca87cb70-4c1b-4579-a8e8-4efdd7c007e0"
   },
   {
+    "name": "Idira Identity provider",
+    "aaguid": "4b8f3c21-9d6e-4a75-b1f2-8c05e7a94d63"
+  },
+  {
     "name": "Hyper FIDO Pro NFC",
     "aaguid": "23195a52-62d9-40fa-8ee5-23b173f4fb52"
   },
