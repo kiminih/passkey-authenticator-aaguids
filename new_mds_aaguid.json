@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "aaguid": "1b9a550e-7c3d-4f21-8a6b-2d91e405c37f",
+    "name": "1B Pass",
+    "added_at": "2026-12-11T12:40:22.100946Z"
+  },
+  {
+    "aaguid": "de503f9c-21a4-4f76-b4b7-558eb55c6f89",
+    "name": "Devolutions supports passkeys, passwords, and OTPs on all platforms",
+    "added_at": "2026-12-11T12:40:22.100963Z"
+  },
+  {
+    "aaguid": "dc76bf7a-aecb-4a62-8079-13ae0a1e51e0",
+    "name": "BlindPass end-to-end encrypted vault for passwords, passkeys and developer secrets; passkeys sync through the vault in the BlindPass browser extension for Chrome and Firefox",
+    "added_at": "2026-12-11T12:40:22.100967Z"
+  },
+  {
+    "aaguid": "45e3057e-b2f9-48ed-912f-9b901e153b16",
+    "name": "Uniqkey password manager with passkeys in the browser extension and the iOS and Android apps",
+    "added_at": "2026-12-11T12:40:22.100980Z"
+  },
+  {
+    "aaguid": "259d813c-53b2-412d-b159-2d95afd343ec",
+    "name": "MARX TOKEY 3 FIDO Security Key - FIDO2 Certified Authenticator",
+    "added_at": "2026-12-11T12:40:22.100994Z"
+  }
+]

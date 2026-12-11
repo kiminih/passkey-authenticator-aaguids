@@ -548,6 +548,10 @@
     "aaguid": "019614a3-2703-7e35-a453-285fd06c5d24"
   },
   {
+    "name": "1B Pass",
+    "aaguid": "1b9a550e-7c3d-4f21-8a6b-2d91e405c37f"
+  },
+  {
     "name": "YubiKey 5 Series with Lightning Preview",
     "aaguid": "3124e301-f14e-4e38-876d-fbeeb090e7bf"
   },
@@ -696,6 +700,10 @@
     "aaguid": "30b5035e-d297-4ff7-b00b-addc96ba6a98"
   },
   {
+    "name": "Devolutions supports passkeys, passwords, and OTPs on all platforms",
+    "aaguid": "de503f9c-21a4-4f76-b4b7-558eb55c6f89"
+  },
+  {
     "name": "Security Key Series with NFC (Consumer Profile)",
     "aaguid": "0f083f18-4105-43a8-ad69-24e812e38141"
   },
@@ -734,6 +742,10 @@
   {
     "name": "Enterprise Security Key Series with NFC (Enterprise Profile)",
     "aaguid": "ab7d1767-3fa0-4388-b6c4-feef7a844809"
+  },
+  {
+    "name": "BlindPass end-to-end encrypted vault for passwords, passkeys and developer secrets; passkeys sync through the vault in the BlindPass browser extension for Chrome and Firefox",
+    "aaguid": "dc76bf7a-aecb-4a62-8079-13ae0a1e51e0"
   },
   {
     "name": "YubiKey 5 Series with NFC (Consumer Profile)",
@@ -1028,7 +1040,7 @@
     "aaguid": "ca4cff1b-5a81-4404-8194-59aabcf1660b"
   },
   {
-    "name": "TEST (DUMMY RECORD)",
+    "name": "Legacy devices (Not in production)",
     "aaguid": "ab32f0c6-2239-afbb-c470-d2ef4e254db6"
   },
   {
@@ -1292,6 +1304,10 @@
     "aaguid": "ba76a271-6eb6-4171-874d-b6428dbe3437"
   },
   {
+    "name": "Uniqkey password manager with passkeys in the browser extension and the iOS and Android apps",
+    "aaguid": "45e3057e-b2f9-48ed-912f-9b901e153b16"
+  },
+  {
     "name": "YubiKey Bio Series - Multi-protocol Edition (Enterprise Profile)",
     "aaguid": "97e6a830-c952-4740-95fc-7c78dc97ce47"
   },
@@ -1454,6 +1470,10 @@
   {
     "name": "ellipticSecure MIRkey USB Authenticator",
     "aaguid": "eb3b131e-59dc-536a-d176-cb7306da10f5"
+  },
+  {
+    "name": "MARX TOKEY 3 FIDO Security Key - FIDO2 Certified Authenticator",
+    "aaguid": "259d813c-53b2-412d-b159-2d95afd343ec"
   },
   {
     "name": "IDEMIA SOLVO Fly 80 R1 FIDO Card Draft",
