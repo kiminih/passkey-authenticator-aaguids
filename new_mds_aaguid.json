@@ -1,12 +1,1 @@
-[
-  {
-    "aaguid": "69840def-9dcf-4632-bf87-6ac2e451b4f5",
-    "name": "Single-device passkeys on secure hardware for Android, using both the secure element and the TEE.",
-    "added_at": "2026-12-12T12:50:45.025582Z"
-  },
-  {
-    "aaguid": "c6249300-12f3-6298-36c6-b7398671e3b7",
-    "name": "StarSign FIDO Card 2.3",
-    "added_at": "2026-12-12T12:50:45.025593Z"
-  }
-]
+[]

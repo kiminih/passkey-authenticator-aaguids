@@ -1084,6 +1084,10 @@
     "aaguid": "6832d205-75f2-44c7-a864-e868c796d06e"
   },
   {
+    "name": "Single-device passkeys on secure hardware for Android, using both the secure element and the TEE.",
+    "aaguid": "69840def-9dcf-4632-bf87-6ac2e451b4f5"
+  },
+  {
     "name": "Password Bunny password manager with synced passkeys, passwords, and authenticator codes on iOS, macOS, Android, and a Chromium browser extension",
     "aaguid": "5a76e4b2-7c1f-4d3e-9b9a-8e2f5c1d6a30"
   },
@@ -1126,6 +1130,10 @@
   {
     "name": "USB/NFC Passcode Authenticator",
     "aaguid": "cfcb13a2-244f-4b36-9077-82b79d6a7de7"
+  },
+  {
+    "name": "StarSign FIDO Card 2.3",
+    "aaguid": "c6249300-12f3-6298-36c6-b7398671e3b7"
   },
   {
     "name": "VeriMark NFC+ USB-A Security Key",
