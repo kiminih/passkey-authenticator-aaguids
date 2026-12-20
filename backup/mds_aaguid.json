@@ -20,6 +20,10 @@
     "aaguid": "51787637-8ab8-460c-9302-de0b853d4ffb"
   },
   {
+    "name": "KeePassFerry: passkeys and passwords stored in your KeePass database, with browser extensions for Edge, Chrome and Firefox on Windows",
+    "aaguid": "fa3fe993-9be6-4913-b5f7-4dcb2d4dfe50"
+  },
+  {
     "name": "YubiKey 5 Series with NFC KVZR57",
     "aaguid": "9eb7eabc-9db5-49a1-b6c3-555a802093f4"
   },
@@ -486,6 +490,10 @@
   {
     "name": "YubiKey 5 FIPS Series with NFC (Enterprise Profile)",
     "aaguid": "79f3c8ba-9e35-484b-8f47-53a5a0f5c630"
+  },
+  {
+    "name": "Passli passkey manager (ES256, Ed25519, ML-DSA-44, ML-DSA-65, ML-DSA-87)",
+    "aaguid": "38d14fa0-876a-4877-b5a8-da2cdc4a8b75"
   },
   {
     "name": "WebComm OETHenticator",
@@ -1424,6 +1432,10 @@
     "aaguid": "d41f5a69-b817-4144-a13c-9ebd6d9254d6"
   },
   {
+    "name": "HID Crescendo Key V3",
+    "aaguid": "e4e55189-a28f-4573-9b6d-638718060e1b"
+  },
+  {
     "name": "Codebook Password Manager FIDO2 passkey authenticator. https://www.zetetic.net/codebook/ User verification is performed by Codebook; P-256/ES256 WebAuthn operations.",
     "aaguid": "a63ac290-c20f-4048-8e84-f1565222be28"
   },
@@ -1470,6 +1482,10 @@
   {
     "name": "YubiKey 5 CCN Series with NFC",
     "aaguid": "3aa78eb1-ddd8-46a8-a821-8f8ec57a7bd5"
+  },
+  {
+    "name": "HID Crescendo 4000",
+    "aaguid": "9932fe83-20f3-4b8d-93bb-40efd932b0ad"
   },
   {
     "name": "OCTATCO EzQuant FIDO2 AUTHENTICATOR",
